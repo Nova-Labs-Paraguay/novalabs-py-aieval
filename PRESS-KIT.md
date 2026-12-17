@@ -1,6 +1,6 @@
 # PY-AIEval v0.1 — Press Kit factual
 
-**Estado:** publicado el 3 de octubre de 2026 (release `PY-AIEval-v0.1.0`). Usar los enlaces de la sección «Artefactos de referencia».
+**Estado:** v0.1.0 publicada el 3 de octubre de 2026; versión vigente: v0.1.1 (release `PY-AIEval-v0.1.1`), que agrega un DOI y corrige metadatos, sin cambios en el harness ni en los tasksets. Usar los enlaces de la sección «Artefactos de referencia».
 
 ## Titular recomendado
 
@@ -24,11 +24,12 @@ Los tasksets públicos de v0.1 están marcados explícitamente como `rankable: f
 
 - Canonical humano: `https://www.novalabs.com.py/investigacion/benchmark`
 - Repositorio: `https://github.com/Nova-Labs-Paraguay/novalabs-py-aieval`
-- Release: `https://github.com/Nova-Labs-Paraguay/novalabs-py-aieval/releases/tag/PY-AIEval-v0.1.0`
+- Release: `https://github.com/Nova-Labs-Paraguay/novalabs-py-aieval/releases/tag/PY-AIEval-v0.1.1`
+- DOI: `https://doi.org/10.5281/zenodo.25311671`
 - Stage 1 artifact SHA-256: `4ffddc7fa09c5092258a632f79fb051e3b82ddbd142fad1383578a9c8491858d`
 - Inventory SHA-256 staged: `503a415a2558a70fc853cfe500235e19962ad2cca7778a33d77d260ff64c2502`
 
-Citar siempre el release `PY-AIEval-v0.1.0`; el tag no se mueve. Una corrección se publica como una versión nueva.
+Citar el release `PY-AIEval-v0.1.1`; los tags no se mueven. Una corrección se publica como una versión nueva.
 
 ## Qué demuestra
 
@@ -66,7 +67,7 @@ Sí. El repositorio público incluye templates para bugs, fallos de reproducibil
 
 ## Cita sugerida
 
-> Nova Labs Research. *PY-AIEval v0.1*. 2026. Canonical: https://www.novalabs.com.py/investigacion/benchmark
+> Palau, M., y Nova Labs Research. *PY-AIEval v0.1.1*. 2026. https://doi.org/10.5281/zenodo.25311671
 
 La metadata machine-readable se publica en `CITATION.cff`.
 

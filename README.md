@@ -23,4 +23,4 @@ npm run verify:release
 
 Canonical: https://www.novalabs.com.py/investigacion/benchmark
 
-Para crítica o replicación, usá los issue templates públicos con versión, protocolo y evidencia. Citación machine-readable: `CITATION.cff`. No hay DOI para v0.1.0.
+Para crítica o replicación, usá los issue templates públicos con versión, protocolo y evidencia. Citación machine-readable: `CITATION.cff`. DOI de la v0.1.1: [10.5281/zenodo.25311671](https://doi.org/10.5281/zenodo.25311671).

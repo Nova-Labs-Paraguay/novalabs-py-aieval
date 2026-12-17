@@ -1,9 +1,13 @@
 cff-version: 1.2.0
-message: "If you use PY-AIEval, please cite it using these metadata. v0.1.0 has no DOI."
+message: "If you use PY-AIEval, please cite it using these metadata."
 title: "PY-AIEval"
-version: "0.1.0"
-date-released: 2026-10-03
+version: "0.1.1"
+doi: "10.5281/zenodo.25311671"
+date-released: 2026-12-17
 authors:
+  - family-names: "Palau"
+    given-names: "Mateo"
+    affiliation: "Nova Labs Paraguay"
   - name: "Nova Labs Research"
 url: "https://www.novalabs.com.py/investigacion/benchmark"
 repository-code: "https://github.com/Nova-Labs-Paraguay/novalabs-py-aieval"

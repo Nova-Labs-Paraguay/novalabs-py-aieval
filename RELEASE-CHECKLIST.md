@@ -1,6 +1,6 @@
 # PY-AIEval v0.1 Release Checklist
 
-**State:** published. The public repository is `Nova-Labs-Paraguay/novalabs-py-aieval` and the release is `PY-AIEval-v0.1.0` (2026-10-03). The tag points at commit `3d9b1e0e604216180961869108156e1458d336cb`. v0.1.0 has no DOI and is not published to npm.
+**State:** published. The public repository is `Nova-Labs-Paraguay/novalabs-py-aieval` and the release is `PY-AIEval-v0.1.0` (2026-10-03). The tag points at commit `3d9b1e0e604216180961869108156e1458d336cb`. v0.1.0 has no DOI and is not published to npm. v0.1.1 is a citation and archival release with DOI `10.5281/zenodo.25311671`; see "v0.1.1" below.
 
 ## Package gates
 
@@ -57,11 +57,18 @@ The mirrored package in `mateopalau/nova-py-aieval` is currently private.
 - [ ] Verify the canonical page after deployment.
 - [ ] Publish the technical announcement only after the preceding public steps are complete.
 
+## v0.1.1 citation and archival release
+
+- [x] Harness, scorers, tasksets and Stage 1 artifact are unchanged from v0.1.0.
+- [x] Reserve DOI `10.5281/zenodo.25311671` in a Zenodo draft and record it in `CITATION.cff`, `README.md` and `RELEASE-MANIFEST.json`.
+- [ ] Create tag and GitHub Release `PY-AIEval-v0.1.1`.
+- [ ] Publish the Zenodo record with the source archive of that tag. The DOI resolves only after this step, and the files cannot be changed afterwards.
+- [ ] Update the citation on `https://www.novalabs.com.py/investigacion/benchmark`.
+
 ## Deferred by design
 
 - npm registry publication: intentionally blocked for v0.1.0; GitHub source/release is the approved distribution channel.
 - Hugging Face upload: deferred because v0.1.0 is not a model or dataset release.
-- Zenodo/DOI: deferred until scholarly archival citation materially benefits a later benchmark/report release.
 - Public leaderboard: blocked until stable tasksets, contamination gates and same-protocol model runs justify one.
 
 Historical tags must never be force-updated.
